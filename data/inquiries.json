@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1777534460965",
+    "name": "mark tang",
+    "company": "",
+    "email": "11111tangminjun@163.com",
+    "phone": "",
+    "subject": "",
+    "message": "请问三菱PLC多少钱",
+    "createdAt": "2026-04-30T07:34:20.965Z",
+    "status": "new"
+  },
+  {
+    "id": "1777557053268",
+    "name": "tang",
+    "company": "",
+    "email": "11111tangminjun@163.com",
+    "phone": "",
+    "subject": "plc",
+    "message": "99",
+    "createdAt": "2026-04-30T13:50:53.268Z",
+    "status": "new"
+  }
+]

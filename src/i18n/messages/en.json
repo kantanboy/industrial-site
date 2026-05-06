@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Collection",
+    "solutions": "Solutions",
+    "about": "Our Heritage",
+    "contact": "Enquire",
+    "admin": "Admin"
+  },
+  "home": {
+    "hero": {
+      "title": "Precision Automation,<br/>Redefined.",
+      "subtitle": "Curated industrial control systems for manufacturers who demand nothing less than absolute precision. Experience the art of automation with AURUM.",
+      "cta1": "Explore the Collection",
+      "cta2": "Speak to a Curator"
+    },
+    "categories": {
+      "title": "The Collection",
+      "subtitle": "Every piece meticulously sourced from the world's finest automation maisons.",
+      "plc": {
+        "title": "PLC Controllers",
+        "desc": "The nerve center of precision manufacturing. Curated from Siemens, Mitsubishi, and Omron."
+      },
+      "hmi": {
+        "title": "HMI Interfaces",
+        "desc": "Where human intuition meets machine precision. Exquisite touch interfaces for the discerning operator."
+      },
+      "siemens": {
+        "title": "Siemens Atelier",
+        "desc": "The pinnacle of German engineering. S7 series PLCs, drives, and servo systems."
+      },
+      "mitsubishi": {
+        "title": "Mitsubishi Reserve",
+        "desc": "Japanese precision at its finest. FX and Q series controllers, servo and motion systems."
+      },
+      "ai-vision": {
+        "title": "AI Perception",
+        "desc": "Intelligent vision and acoustic systems. The future of quality assurance, available today."
+      }
+    },
+    "featured": {
+      "title": "Curated Selection",
+      "subtitle": "Hand-picked pieces from our catalog, selected for their exceptional performance and pedigree.",
+      "cta": "View Full Collection",
+      "inquiry": "Request Quotation",
+      "inStock": "Available Now",
+      "hot": "Most Coveted"
+    },
+    "brandStory": {
+      "tag": "Our Heritage",
+      "title": "Engineering Excellence<br/>Since 2008",
+      "p1": "AURUM Industrial was born from a singular conviction: that precision automation is not merely a technical discipline, but an art form. For over fifteen years, we have curated the world's most distinguished industrial control systems for manufacturers who refuse to compromise.",
+      "p2": "Our ateliers in Shanghai and Munich partner directly with the great maisons of automation — Siemens, Mitsubishi, Omron — to bring you equipment that performs as beautifully as it is engineered. Every product in our collection is authenticated, tested, and prepared to the exacting standards our clients expect.",
+      "p3": "We don't sell components. We deliver certainty.",
+      "stats": {
+        "years": "Years of Mastery",
+        "clients": "Distinguished Clients",
+        "products": "Curated Products",
+        "projects": "Completed Commissions"
+      }
+    },
+    "testimonials": {
+      "title": "Words from Our Clients",
+      "subtitle": "The measure of our craft is in the trust of those who depend on it.",
+      "items": [
+        {
+          "quote": "AURUM's team understood our requirements immediately. They sourced a complete Siemens S7-1500 configuration that integrated flawlessly with our existing infrastructure. Delivery was prompt, and their commissioning engineer was meticulous. This is not a vendor — this is a partner.",
+          "author": "Dr. Markus Weber",
+          "role": "Chief Technology Officer",
+          "company": "Weber Precision GmbH, Munich",
+          "stars": 5
+        },
+        {
+          "quote": "We switched to AURUM for all our Mitsubishi servo requirements three years ago. The consistency in product quality, the white-glove handling of every shipment, and the depth of technical knowledge from their curation team is simply unmatched in the industrial sector.",
+          "author": "Sarah Chen",
+          "role": "Director of Manufacturing",
+          "company": "NovaTech Industries, London",
+          "stars": 5
+        },
+        {
+          "quote": "What sets AURUM apart is their understanding that uptime is everything. When we needed a replacement HMI panel urgently, their concierge service had it at our facility in Frankfurt within 18 hours. That level of dedication is what makes them indispensable to our operations.",
+          "author": "Jean-Pierre Laurent",
+          "role": "Operations Director",
+          "company": "Laurent Mécanique SA, Lyon",
+          "stars": 5
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about acquiring exceptional automation equipment.",
+      "items": [
+        {
+          "q": "Are all products genuine and factory-original?",
+          "a": "Every item in our collection is sourced directly from authorized distributors and the original manufacturers. We provide full traceability documentation, certificates of authenticity, and manufacturer warranty with every acquisition. This is non-negotiable."
+        },
+        {
+          "q": "What warranty and after-sales support do you provide?",
+          "a": "All products carry full manufacturer warranty — typically 12 to 24 months depending on the brand. Beyond the warranty period, our technical concierge team remains available for consultation, troubleshooting, and replacement sourcing."
+        },
+        {
+          "q": "How quickly can I receive my order?",
+          "a": "For items marked 'Available Now', we ship within 24 hours from our climate-controlled inventory centers. Standard delivery to Europe is 3-5 business days via our premium logistics partners. Express options are available upon request."
+        },
+        {
+          "q": "Do you offer on-site commissioning and technical support?",
+          "a": "We do. Our engineering curators are available for on-site commissioning, system integration consultation, and technical training. This is a bespoke service — please speak to your dedicated account curator to arrange an engagement."
+        },
+        {
+          "q": "Can you source products not listed in your collection?",
+          "a": "Our sourcing network spans the globe. If you require a specific model, configuration, or even a discontinued part, our procurement specialists will locate it. This concierge sourcing service is one of our most valued offerings."
+        },
+        {
+          "q": "Do you ship internationally? What about customs?",
+          "a": "We serve clients across Europe, North America, and Asia. All shipments include full customs documentation and are handled by our logistics partners who specialize in industrial equipment import/export. Duties and taxes are calculated transparently at checkout."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Elevate Your Operation?",
+      "subtitle": "Speak to one of our curation specialists about your requirements. No obligation, absolute discretion.",
+      "button": "Begin a Conversation"
+    }
+  },
+  "products": {
+    "title": "The Complete Collection",
+    "subtitle": "Browse our entire catalog of curated automation systems.",
+    "all": "All",
+    "plc": "PLC Controllers",
+    "hmi": "HMI Interfaces",
+    "siemens": "Siemens Atelier",
+    "mitsubishi": "Mitsubishi Reserve",
+    "ai-vision": "AI Perception",
+    "inquiry": "Request Quotation",
+    "detail": "View Details",
+    "specs": "Technical Specifications",
+    "features": "Distinguishing Features",
+    "related": "You May Also Consider"
+  },
+  "solutions": {
+    "title": "Bespoke Solutions",
+    "subtitle": "Tailored automation configurations for the most demanding applications.",
+    "s1_title": "Intelligent Production Lines",
+    "s1_desc": "End-to-end line automation curated around PLC and HMI excellence, delivering seamless intelligent control across every station.",
+    "s2_title": "Precision Water Treatment",
+    "s2_desc": "Siemens PLC-driven control architectures with remote telemetry and real-time analytics for critical water infrastructure.",
+    "s3_title": "High-Speed Packaging Systems",
+    "s3_desc": "Mitsubishi servo and PLC configurations engineered for speed, precision, and relentless reliability in packaging applications.",
+    "s4_title": "Building Intelligence",
+    "s4_desc": "Integrated control solutions harmonizing HVAC, illumination, and security subsystems into a single, elegant interface.",
+    "s5_title": "Energy Stewardship",
+    "s5_desc": "Comprehensive energy data acquisition and management systems for the sustainability-conscious enterprise.",
+    "s6_title": "Predictive Maintenance",
+    "s6_desc": "IoT-enabled remote monitoring architectures that anticipate service needs before they become interruptions."
+  },
+  "about": {
+    "title": "Our Heritage",
+    "subtitle": "Curating precision automation since 2008.",
+    "intro": "AURUM Industrial is a specialist curator of premium industrial automation systems and components. We partner with the world's most prestigious manufacturers — Siemens, Mitsubishi, Omron, Weinview — to deliver equipment of uncompromising quality. Our team combines deep engineering expertise with an unwavering commitment to client service, from initial consultation through commissioning and beyond.",
+    "mission": "To be the world's most trusted curator of precision automation — where every acquisition is an assurance of quality, authenticity, and enduring performance.",
+    "values": {
+      "title": "Our Principles",
+      "v1_title": "Authenticity",
+      "v1_desc": "Every product we deliver is genuine, traceable, and fully warranted. There is no alternative.",
+      "v2_title": "Mastery",
+      "v2_desc": "Continuous cultivation of expertise. Our curators are engineers first, always at the frontier of automation technology.",
+      "v3_title": "Devotion",
+      "v3_desc": "Client success is our singular metric. We measure ourselves by the performance of your systems, not our sales.",
+      "v4_title": "Discretion",
+      "v4_desc": "We operate with the confidentiality and professionalism our clients' operations demand."
+    }
+  },
+  "contact": {
+    "title": "Begin a Conversation",
+    "subtitle": "We welcome the opportunity to understand your requirements.",
+    "form": {
+      "name": "Full Name",
+      "company": "Company",
+      "email": "Email Address",
+      "phone": "Telephone",
+      "subject": "Subject",
+      "message": "Tell us about your requirements",
+      "submit": "Send Enquiry",
+      "success": "Thank you. A curation specialist will respond within one business day.",
+      "error": "We apologize — something went wrong. Please email us directly at curators@aurum-industrial.com."
+    },
+    "info": {
+      "title": "Our Ateliers",
+      "address": "Address",
+      "phone": "Telephone",
+      "email": "Email",
+      "hours": "Hours of Operation",
+      "hours_value": "Monday – Friday, 9:00 – 18:00 CET"
+    }
+  },
+  "chat": {
+    "title": "Concierge",
+    "placeholder": "How may we assist you?",
+    "welcome": "Good day. I am your AURUM Industrial concierge. How may I assist with your automation requirements?",
+    "send": "Send",
+    "close": "Close",
+    "thinking": "One moment..."
+  },
+  "admin": {
+    "login": "Admin Login",
+    "username": "Username",
+    "password": "Password",
+    "login_btn": "Login",
+    "dashboard": "Dashboard",
+    "products_mgmt": "Product Management",
+    "inquiries": "Inquiries",
+    "page_content": "Page Content",
+    "analytics": "Analytics",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "logout": "Logout",
+    "add_product": "Add Product",
+    "edit": "Edit",
+    "delete": "Delete",
+    "no_inquiries": "No inquiries yet"
+  },
+  "footer": {
+    "desc": "AURUM Industrial — Curator of precision automation systems. Siemens, Mitsubishi, Omron, and Weinview — authenticated, tested, delivered with distinction.",
+    "collection": "The Collection",
+    "company": "The Maison",
+    "contact_us": "Contact",
+    "copyright": "All Rights Reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

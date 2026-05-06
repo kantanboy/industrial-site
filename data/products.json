@@ -1,0 +1,801 @@
+[
+  {
+    "id": "1",
+    "name": "S7-1200 Compact PLC",
+    "nameZh": "S7-1200 修改",
+    "category": "siemens",
+    "brand": "SIEMENS",
+    "model": "CPU 1214C DC/DC/DC",
+    "specs": [
+      {
+        "label": "I/O Points",
+        "labelZh": "I/O点数",
+        "value": "14 DI / 10 DO"
+      },
+      {
+        "label": "Memory",
+        "labelZh": "内存",
+        "value": "100 KB"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "PROFINET"
+      },
+      {
+        "label": "Power",
+        "labelZh": "电源",
+        "value": "24V DC"
+      }
+    ],
+    "features": [
+      "Compact design",
+      "PROFINET built-in",
+      "Expandable I/O",
+      "PID control"
+    ],
+    "featuresZh": [
+      "紧凑设计",
+      "内置PROFINET",
+      "可扩展I/O",
+      "PID控制"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": true
+  },
+  {
+    "id": "2",
+    "name": "S7-1500 Advanced Controller",
+    "nameZh": "S7-1500 高级控制器",
+    "category": "siemens",
+    "brand": "SIEMENS",
+    "model": "CPU 1516-3 PN/DP",
+    "specs": [
+      {
+        "label": "Processing Speed",
+        "labelZh": "处理速度",
+        "value": "10 ns"
+      },
+      {
+        "label": "Memory",
+        "labelZh": "内存",
+        "value": "1 MB"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "PROFINET/DP"
+      },
+      {
+        "label": "Motion Control",
+        "labelZh": "运动控制",
+        "value": "Integrated"
+      }
+    ],
+    "features": [
+      "High performance",
+      "Multi-protocol",
+      "Integrated safety",
+      "OPC UA"
+    ],
+    "featuresZh": [
+      "高性能",
+      "多协议支持",
+      "集成安全",
+      "OPC UA"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": true
+  },
+  {
+    "id": "3",
+    "name": "FX5U Compact PLC",
+    "nameZh": "FX5U 紧凑型PLC",
+    "category": "mitsubishi",
+    "brand": "MITSUBISHI",
+    "model": "FX5U-64MT/ES",
+    "specs": [
+      {
+        "label": "I/O Points",
+        "labelZh": "I/O点数",
+        "value": "32 DI / 32 DO"
+      },
+      {
+        "label": "Memory",
+        "labelZh": "内存",
+        "value": "64K Steps"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "Ethernet/RS-485"
+      },
+      {
+        "label": "Positioning",
+        "labelZh": "定位功能",
+        "value": "4-axis"
+      }
+    ],
+    "features": [
+      "High-speed processing",
+      "Built-in Ethernet",
+      "Simple programming",
+      "Compact size"
+    ],
+    "featuresZh": [
+      "高速处理",
+      "内置以太网",
+      "编程简单",
+      "体积小巧"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": true
+  },
+  {
+    "id": "4",
+    "name": "Q Series System PLC",
+    "nameZh": "Q系列 系统PLC",
+    "category": "mitsubishi",
+    "brand": "MITSUBISHI",
+    "model": "Q06UDVCPU",
+    "specs": [
+      {
+        "label": "Program Capacity",
+        "labelZh": "程序容量",
+        "value": "60K Steps"
+      },
+      {
+        "label": "Processing Speed",
+        "labelZh": "处理速度",
+        "value": "1.9 ns"
+      },
+      {
+        "label": "Max I/O",
+        "labelZh": "最大I/O",
+        "value": "4096 points"
+      },
+      {
+        "label": "Network",
+        "labelZh": "网络",
+        "value": "CC-Link IE"
+      }
+    ],
+    "features": [
+      "Ultra-high speed",
+      "Large-scale control",
+      "Redundant system",
+      "Advanced networking"
+    ],
+    "featuresZh": [
+      "超高速处理",
+      "大规模控制",
+      "冗余系统",
+      "高级网络"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "5",
+    "name": "MT8106iP HMI Touch Screen",
+    "nameZh": "MT8106iP 触摸屏",
+    "category": "hmi",
+    "brand": "WEINVIEW",
+    "model": "MT8106iP",
+    "specs": [
+      {
+        "label": "Display Size",
+        "labelZh": "显示尺寸",
+        "value": "10.1\" TFT"
+      },
+      {
+        "label": "Resolution",
+        "labelZh": "分辨率",
+        "value": "1024 x 600"
+      },
+      {
+        "label": "Memory",
+        "labelZh": "内存",
+        "value": "256 MB"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "COM/ETH/USB"
+      }
+    ],
+    "features": [
+      "High-brightness LCD",
+      "Multi-protocol support",
+      "EasyBuilder Pro",
+      "Remote access"
+    ],
+    "featuresZh": [
+      "高亮LCD",
+      "多协议支持",
+      "EasyBuilder Pro",
+      "远程访问"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": true
+  },
+  {
+    "id": "6",
+    "name": "MT8071iP Economy HMI",
+    "nameZh": "MT8071iP 经济型触摸屏",
+    "category": "hmi",
+    "brand": "WEINVIEW",
+    "model": "MT8071iP",
+    "specs": [
+      {
+        "label": "Display Size",
+        "labelZh": "显示尺寸",
+        "value": "7\" TFT"
+      },
+      {
+        "label": "Resolution",
+        "labelZh": "分辨率",
+        "value": "800 x 480"
+      },
+      {
+        "label": "Memory",
+        "labelZh": "内存",
+        "value": "128 MB"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "COM/USB"
+      }
+    ],
+    "features": [
+      "Cost-effective",
+      "Compact design",
+      "Easy programming",
+      "Reliable operation"
+    ],
+    "featuresZh": [
+      "高性价比",
+      "紧凑设计",
+      "编程简单",
+      "运行可靠"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "7",
+    "name": "SIMATIC ET 200SP I/O",
+    "nameZh": "SIMATIC ET 200SP 分布式I/O",
+    "category": "siemens",
+    "brand": "SIEMENS",
+    "model": "ET 200SP IM 155-6 PN ST",
+    "specs": [
+      {
+        "label": "Modules",
+        "labelZh": "模块数量",
+        "value": "Max 64"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "PROFINET IRT"
+      },
+      {
+        "label": "Protection",
+        "labelZh": "防护等级",
+        "value": "IP20"
+      },
+      {
+        "label": "Cycle Time",
+        "labelZh": "循环时间",
+        "value": "<1 ms"
+      }
+    ],
+    "features": [
+      "Modular design",
+      "Hot-swappable",
+      "Diagnostics built-in",
+      "Compact footprint"
+    ],
+    "featuresZh": [
+      "模块化设计",
+      "热插拔",
+      "内置诊断",
+      "紧凑布局"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "8",
+    "name": "MR-J4 Servo Amplifier",
+    "nameZh": "MR-J4 伺服放大器",
+    "category": "mitsubishi",
+    "brand": "MITSUBISHI",
+    "model": "MR-J4-70A",
+    "specs": [
+      {
+        "label": "Power",
+        "labelZh": "功率",
+        "value": "750W"
+      },
+      {
+        "label": "Control Mode",
+        "labelZh": "控制模式",
+        "value": "Position/Speed/Torque"
+      },
+      {
+        "label": "Encoder",
+        "labelZh": "编码器",
+        "value": "22-bit"
+      },
+      {
+        "label": "Network",
+        "labelZh": "网络",
+        "value": "SSCNET III/H"
+      }
+    ],
+    "features": [
+      "High precision",
+      "Quick response",
+      "Vibration suppression",
+      "One-touch tuning"
+    ],
+    "featuresZh": [
+      "高精度",
+      "快速响应",
+      "振动抑制",
+      "一键调谐"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "9",
+    "name": "FX3U Compact PLC",
+    "nameZh": "FX3U 紧凑型PLC",
+    "category": "plc",
+    "brand": "MITSUBISHI",
+    "model": "FX3U-48MT/ES-A",
+    "specs": [
+      {
+        "label": "I/O Points",
+        "labelZh": "I/O点数",
+        "value": "24 DI / 24 DO"
+      },
+      {
+        "label": "Memory",
+        "labelZh": "内存",
+        "value": "64K Steps"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "RS-422/485"
+      },
+      {
+        "label": "High-speed",
+        "labelZh": "高速计数",
+        "value": "6ch 100kHz"
+      }
+    ],
+    "features": [
+      "Proven reliability",
+      "Widely compatible",
+      "Cost-effective",
+      "Easy to use"
+    ],
+    "featuresZh": [
+      "成熟可靠",
+      "广泛兼容",
+      "经济实惠",
+      "易于使用"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "10",
+    "name": "SIMATIC HMI KTP700",
+    "nameZh": "SIMATIC HMI KTP700",
+    "category": "hmi",
+    "brand": "SIEMENS",
+    "model": "KTP700 Basic PN",
+    "specs": [
+      {
+        "label": "Display Size",
+        "labelZh": "显示尺寸",
+        "value": "7\" TFT"
+      },
+      {
+        "label": "Resolution",
+        "labelZh": "分辨率",
+        "value": "800 x 480"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "PROFINET"
+      },
+      {
+        "label": "Keys",
+        "labelZh": "按键",
+        "value": "Touch + 8 Function"
+      }
+    ],
+    "features": [
+      "PROFINET connectivity",
+      "Alarm system",
+      "Recipe management",
+      "Rugged design"
+    ],
+    "featuresZh": [
+      "PROFINET连接",
+      "报警系统",
+      "配方管理",
+      "坚固设计"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "11",
+    "name": "SINAMICS V20 Inverter",
+    "nameZh": "SINAMICS V20 变频器",
+    "category": "siemens",
+    "brand": "SIEMENS",
+    "model": "6SL3210-5BB17-5UV1",
+    "specs": [
+      {
+        "label": "Power",
+        "labelZh": "功率",
+        "value": "0.75 kW"
+      },
+      {
+        "label": "Voltage",
+        "labelZh": "电压",
+        "value": "1AC 230V"
+      },
+      {
+        "label": "Protection",
+        "labelZh": "防护等级",
+        "value": "IP20"
+      },
+      {
+        "label": "Control",
+        "labelZh": "控制方式",
+        "value": "V/f, Vector"
+      }
+    ],
+    "features": [
+      "Easy commissioning",
+      "Energy efficient",
+      "Robust design",
+      "Wide voltage range"
+    ],
+    "featuresZh": [
+      "调试简便",
+      "节能高效",
+      "坚固耐用",
+      "宽电压范围"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "12",
+    "name": "cMT3160X Cloud HMI",
+    "nameZh": "cMT3160X 云HMI",
+    "category": "hmi",
+    "brand": "WEINVIEW",
+    "model": "cMT3160X",
+    "specs": [
+      {
+        "label": "Display Size",
+        "labelZh": "显示尺寸",
+        "value": "15.6\" TFT"
+      },
+      {
+        "label": "Resolution",
+        "labelZh": "分辨率",
+        "value": "1920 x 1080"
+      },
+      {
+        "label": "Cloud",
+        "labelZh": "云连接",
+        "value": "IIoT Built-in"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "ETH/WiFi/COM"
+      }
+    ],
+    "features": [
+      "Full HD display",
+      "IIoT ready",
+      "OPC UA support",
+      "Mobile monitoring"
+    ],
+    "featuresZh": [
+      "全高清显示",
+      "IIoT就绪",
+      "OPC UA支持",
+      "移动监控"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "13",
+    "name": "AI Visual Inspection System",
+    "nameZh": "AI视觉检测系统",
+    "category": "ai-vision",
+    "brand": "IndAuto AI",
+    "model": "IVS-2000",
+    "specs": [
+      {
+        "label": "Resolution",
+        "labelZh": "分辨率",
+        "value": "12 MP"
+      },
+      {
+        "label": "Detection Speed",
+        "labelZh": "检测速度",
+        "value": "200 pcs/min"
+      },
+      {
+        "label": "Accuracy",
+        "labelZh": "检测精度",
+        "value": "99.5%"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "通讯接口",
+        "value": "GigE / USB 3.0"
+      }
+    ],
+    "features": [
+      "Deep learning engine",
+      "Defect classification",
+      "Real-time analytics",
+      "Easy integration"
+    ],
+    "featuresZh": [
+      "深度学习引擎",
+      "缺陷分类",
+      "实时分析",
+      "易于集成"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": true
+  },
+  {
+    "id": "14",
+    "name": "Industrial Smart Camera",
+    "nameZh": "工业智能相机",
+    "category": "ai-vision",
+    "brand": "IndAuto AI",
+    "model": "ISC-500",
+    "specs": [
+      {
+        "label": "Sensor",
+        "labelZh": "传感器",
+        "value": "CMOS 5 MP"
+      },
+      {
+        "label": "Frame Rate",
+        "labelZh": "帧率",
+        "value": "60 fps"
+      },
+      {
+        "label": "Processor",
+        "labelZh": "处理器",
+        "value": "NPU 2 TOPS"
+      },
+      {
+        "label": "Protection",
+        "labelZh": "防护等级",
+        "value": "IP67"
+      }
+    ],
+    "features": [
+      "Built-in AI processor",
+      "PoE powered",
+      "Industrial housing",
+      "Pre-trained models"
+    ],
+    "featuresZh": [
+      "内置AI处理器",
+      "PoE供电",
+      "工业外壳",
+      "预训练模型"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "15",
+    "name": "AI Audio Analysis System",
+    "nameZh": "设备监测AI音频分析系统",
+    "category": "ai-vision",
+    "brand": "IndAuto AI",
+    "model": "AAS-1000",
+    "specs": [
+      {
+        "label": "Frequency Range",
+        "labelZh": "频率范围",
+        "value": "20 Hz - 20 kHz"
+      },
+      {
+        "label": "Channels",
+        "labelZh": "通道数",
+        "value": "8"
+      },
+      {
+        "label": "Detection Type",
+        "labelZh": "检测类型",
+        "value": "Anomaly sound"
+      },
+      {
+        "label": "Interface",
+        "labelZh": "接口",
+        "value": "Ethernet / RS-485"
+      }
+    ],
+    "features": [
+      "Anomaly detection",
+      "Predictive maintenance",
+      "Multi-channel",
+      "Real-time alerting"
+    ],
+    "featuresZh": [
+      "异常检测",
+      "预测性维护",
+      "多通道",
+      "实时告警"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "16",
+    "name": "Machine Vision Solution",
+    "nameZh": "机器视觉解决方案",
+    "category": "ai-vision",
+    "brand": "IndAuto AI",
+    "model": "MVS-3000",
+    "specs": [
+      {
+        "label": "Camera Support",
+        "labelZh": "相机支持",
+        "value": "Up to 4 cameras"
+      },
+      {
+        "label": "Algorithm Library",
+        "labelZh": "算法库",
+        "value": "200+ algorithms"
+      },
+      {
+        "label": "Processing",
+        "labelZh": "处理方式",
+        "value": "Edge + Cloud"
+      },
+      {
+        "label": "Protocol",
+        "labelZh": "通讯协议",
+        "value": "MQTT / OPC UA"
+      }
+    ],
+    "features": [
+      "Comprehensive vision library",
+      "Edge computing",
+      "Modular architecture",
+      "Cloud dashboard"
+    ],
+    "featuresZh": [
+      "全面视觉库",
+      "边缘计算",
+      "模块化架构",
+      "云监控面板"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": false
+  },
+  {
+    "id": "17",
+    "name": "Thermal Imaging AI Analysis",
+    "nameZh": "热成像AI分析系统",
+    "category": "ai-vision",
+    "brand": "IndAuto AI",
+    "model": "TIA-800",
+    "specs": [
+      {
+        "label": "Thermal Resolution",
+        "labelZh": "热分辨率",
+        "value": "640 x 480"
+      },
+      {
+        "label": "Temperature Range",
+        "labelZh": "测温范围",
+        "value": "-20~650 C"
+      },
+      {
+        "label": "Accuracy",
+        "labelZh": "测温精度",
+        "value": "+/- 2 C"
+      },
+      {
+        "label": "Analysis",
+        "labelZh": "分析功能",
+        "value": "AI temperature trend"
+      }
+    ],
+    "features": [
+      "Non-contact measurement",
+      "AI trend analysis",
+      "Overheat alarm",
+      "Multi-zone monitoring"
+    ],
+    "featuresZh": [
+      "非接触测量",
+      "AI趋势分析",
+      "过热报警",
+      "多区域监测"
+    ],
+    "description": "",
+    "descriptionZh": "",
+    "image": "",
+    "inStock": true,
+    "hot": true
+  }
+]
